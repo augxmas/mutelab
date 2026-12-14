@@ -11,6 +11,6 @@
     "dev": "node --env-file=../server/.env --import tsx src/daily-collector.ts --daily",
     "legacy": "node --env-file=../server/.env dist/collector.js"
   },
-  "dependencies": { "mssql": "^11.0.1" },
+  "dependencies": { "mssql": "^12.8.4" },
   "devDependencies": { "@types/mssql": "^9.1.7", "@types/node": "^22.0.0", "tsx": "^4.19.0", "typescript": "^5.7.0" }
 }
